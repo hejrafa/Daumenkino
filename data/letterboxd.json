@@ -1,14 +1,37 @@
 {
-  "updated": "2026-11-29T07:28:26.051502+00:00",
+  "updated": "2026-11-29T20:31:41.299208+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-11-29T07:28:25.902910+00:00"
+      "updated": "2026-11-29T20:31:40.926499+00:00"
     },
     "annso": {
-      "updated": "2026-11-29T07:28:26.046531+00:00"
+      "updated": "2026-11-29T20:31:41.097209+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-review-1608084122",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "My Neighbor Totoro",
+      "year": "1988",
+      "url": "https://letterboxd.com/hejrafa/film/my-neighbor-totoro/1/",
+      "date": "2026-11-29",
+      "published": "2026-11-30T01:27:00+13:00",
+      "rating": 5,
+      "review": "I wish my neighbors were this wholesome.",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/7/5/6/47756-my-neighbor-totoro-0-600-0-900-crop.jpg?v=749abe71ad",
+      "tmdbId": "8392",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/95ozIP0A2fKaAXxwDxUEVn74Iux.jpg",
+        "https://image.tmdb.org/t/p/w1280/fxYazFVeOCHpHwuqGuiqcCTw162.jpg",
+        "https://image.tmdb.org/t/p/w1280/eOBuzsjsElwX4ZKexCliTVxhSHi.jpg",
+        "https://image.tmdb.org/t/p/w1280/5AZjLQ8RBAHo0n69gdjDUDfRcmc.jpg"
+      ]
+    },
     {
       "id": "letterboxd-watch-1605358999",
       "author": "annso",
