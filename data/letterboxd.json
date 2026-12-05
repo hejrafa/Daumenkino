@@ -1,14 +1,37 @@
 {
-  "updated": "2026-12-05T07:47:15.369300+00:00",
+  "updated": "2026-12-05T20:30:11.037178+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-05T07:47:15.196626+00:00"
+      "updated": "2026-12-05T20:30:10.634667+00:00"
     },
     "annso": {
-      "updated": "2026-12-05T07:47:15.364490+00:00"
+      "updated": "2026-12-05T20:30:10.794182+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-review-1616697247",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "Dune",
+      "year": "2021",
+      "url": "https://letterboxd.com/hejrafa/film/dune-2021/1/",
+      "date": "2026-12-05",
+      "published": "2026-12-06T07:05:04+13:00",
+      "rating": 4.5,
+      "review": "With this much spice, you better be cookin’.",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
+      "tmdbId": "438631",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/8xNrXo8qmAeW3thE0pbvEnoHJYj.jpg",
+        "https://image.tmdb.org/t/p/w1280/qVgZu5BTx6pu4owCvVOm4zjTfOi.jpg",
+        "https://image.tmdb.org/t/p/w1280/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+        "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg"
+      ]
+    },
     {
       "id": "letterboxd-review-1611812378",
       "author": "hejrafa",
