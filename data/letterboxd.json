@@ -1,14 +1,37 @@
 {
-  "updated": "2026-12-06T20:31:43.929702+00:00",
+  "updated": "2026-12-07T08:13:26.124500+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-06T20:31:43.759955+00:00"
+      "updated": "2026-12-07T08:13:25.763215+00:00"
     },
     "annso": {
-      "updated": "2026-12-06T20:31:43.925193+00:00"
+      "updated": "2026-12-07T08:13:25.915579+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-review-1618651947",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "Dune: Part Two",
+      "year": "2024",
+      "url": "https://letterboxd.com/hejrafa/film/dune-part-two/1/",
+      "date": "2026-12-06",
+      "published": "2026-12-07T09:48:15+13:00",
+      "rating": 4.5,
+      "review": "Two little mice fell in a dune popcorn bucket. One was the emperor and one was Muad'Dib.",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8",
+      "tmdbId": "693134",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+        "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+        "https://image.tmdb.org/t/p/w1280/uUVQCwBsWdQDMssXv1TRvYKnXgS.jpg",
+        "https://image.tmdb.org/t/p/w1280/rRBD8ORo9y34tYkAQJVbn4Ml6tu.jpg"
+      ]
+    },
     {
       "id": "letterboxd-review-1616697247",
       "author": "hejrafa",
