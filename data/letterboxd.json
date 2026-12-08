@@ -1,14 +1,54 @@
 {
-  "updated": "2026-12-07T08:13:26.124500+00:00",
+  "updated": "2026-12-08T02:00:05.520073+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-07T08:13:25.763215+00:00"
+      "updated": "2026-12-08T02:00:04.956874+00:00"
     },
     "annso": {
-      "updated": "2026-12-07T08:13:25.915579+00:00"
+      "updated": "2026-12-08T02:00:05.080709+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-review-1620383300",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "The Incomer",
+      "year": "2026",
+      "url": "https://letterboxd.com/hejrafa/film/the-incomer/",
+      "date": "2026-12-07",
+      "published": "2026-12-08T11:08:28+13:00",
+      "rating": 3.0,
+      "review": "Do not leave the island, it's a trap.",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/2/8/9/8/3/1428983-the-incomer-0-600-0-900-crop.jpg?v=1c6aa17923",
+      "tmdbId": "1554956",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/tcm829PtxDSomGOEXxzO7c0sK3p.jpg",
+        "https://image.tmdb.org/t/p/w1280/gdqm7D25PTLxnIaizZbCGXdqKMD.jpg",
+        "https://image.tmdb.org/t/p/w1280/NXAYlfb6nxAD0HX5mWs3KhYL6F.jpg",
+        "https://image.tmdb.org/t/p/w1280/2MR74WLp2gGgSs42eP2e8Pit3ol.jpg"
+      ]
+    },
+    {
+      "id": "letterboxd-watch-1619791845",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "url": "https://letterboxd.com/hejrafa/film/dune-part-three/",
+      "date": "2026-12-07",
+      "published": "2026-12-08T02:55:01+13:00",
+      "rating": null,
+      "review": "",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "tmdbId": "1170608",
+      "backdrop": "",
+      "imageSource": ""
+    },
     {
       "id": "letterboxd-review-1618651947",
       "author": "hejrafa",
