@@ -1,14 +1,37 @@
 {
-  "updated": "2026-12-12T09:35:08.165404+00:00",
+  "updated": "2026-12-13T04:27:08.404596+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-12T09:35:08.036570+00:00"
+      "updated": "2026-12-13T04:27:08.053418+00:00"
     },
     "annso": {
-      "updated": "2026-12-12T09:35:08.161982+00:00"
+      "updated": "2026-12-13T04:27:08.194169+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-review-1619791845",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "url": "https://letterboxd.com/hejrafa/film/dune-part-three/",
+      "date": "2026-12-07",
+      "published": "2026-12-12T23:05:59+13:00",
+      "rating": 5,
+      "review": "Either we both win… or we both lose. At its core, this is a heist film. And Zimmer made sure it also sounds like one!",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "tmdbId": "1170608",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
+    },
     {
       "id": "letterboxd-watch-1624489427",
       "author": "annso",
