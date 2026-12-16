@@ -1,14 +1,83 @@
 {
-  "updated": "2026-12-15T13:56:53.705507+00:00",
+  "updated": "2026-12-16T08:34:29.539622+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-15T13:56:53.258053+00:00"
+      "updated": "2026-12-16T08:34:28.979262+00:00"
     },
     "annso": {
-      "updated": "2026-12-15T13:56:53.495191+00:00"
+      "updated": "2026-12-16T08:34:29.160927+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-review-1632321782",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "Avengers: Endgame",
+      "year": "2019",
+      "url": "https://letterboxd.com/hejrafa/film/avengers-endgame/3/",
+      "date": "2026-12-15",
+      "published": "2026-12-16T10:17:07+13:00",
+      "rating": 4.0,
+      "review": "Deadpool said it best. It has been miss after miss after this one.",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/2/6/6/6/0/226660-avengers-endgame-0-600-0-900-crop.jpg?v=d4006bfd5e",
+      "tmdbId": "299534",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/9wXPKruA6bWYk2co5ix6fH59Qr8.jpg",
+        "https://image.tmdb.org/t/p/w1280/orjiB3oUIsyz60hoEqkiGpy5CeO.jpg",
+        "https://image.tmdb.org/t/p/w1280/91iy9F1JOG1dvM6M6JNYgvScZpK.jpg",
+        "https://image.tmdb.org/t/p/w1280/5NtF6XT0NGqzFCc3hSZ7x0Q5EoT.jpg"
+      ]
+    },
+    {
+      "id": "letterboxd-review-1632069113",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "Avengers: Infinity War",
+      "year": "2018",
+      "url": "https://letterboxd.com/hejrafa/film/avengers-infinity-war/3/",
+      "date": "2026-12-15",
+      "published": "2026-12-16T07:18:14+13:00",
+      "rating": 4.0,
+      "review": "I like the rabbit the most.",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/2/6/6/6/1/226661-avengers-infinity-war-0-600-0-900-crop.jpg?v=8b35f60c0c",
+      "tmdbId": "299536",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg",
+        "https://image.tmdb.org/t/p/w1280/k3xGG77CAiB0Wr2Y1H3ApihKTkk.jpg",
+        "https://image.tmdb.org/t/p/w1280/lmZFxXgJE3vgrciwuDib0N8CfQo.jpg",
+        "https://image.tmdb.org/t/p/w1280/kbGO5mHPK7rh516MgAIJUQ9RvqD.jpg"
+      ]
+    },
+    {
+      "id": "letterboxd-review-1632472847",
+      "author": "annso",
+      "name": "Ann-Sophie",
+      "title": "Ink",
+      "year": "2026",
+      "url": "https://letterboxd.com/annso/film/ink-2026/",
+      "date": "2026-12-14",
+      "published": "2026-12-16T11:39:22+13:00",
+      "rating": 3.0,
+      "review": "No inch of sympathy for the any of the characters but with that stays true to the vibe of newspaper it portraits",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/0/7/5/9/2/1407592-ink-2026-0-600-0-900-crop.jpg?v=39004eea0a",
+      "tmdbId": "1532610",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/vGk78yhrv7tjVTaMsDS7tMZQ6yB.jpg",
+        "https://image.tmdb.org/t/p/w1280/jAEOcxjzESltrJFTJAPNdRYl0N1.jpg",
+        "https://image.tmdb.org/t/p/w1280/yV5ybC6HHzUYCEogtFzOeUvxRYt.jpg",
+        "https://image.tmdb.org/t/p/w1280/32tmsTSplvFYNzvU1xXbVbqGutj.jpg"
+      ]
+    },
     {
       "id": "letterboxd-review-1630889490",
       "author": "hejrafa",
