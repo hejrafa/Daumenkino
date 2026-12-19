@@ -1,14 +1,31 @@
 {
-  "updated": "2026-12-19T12:09:04.264962+00:00",
+  "updated": "2026-12-19T17:05:40.517088+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-19T12:09:04.137749+00:00"
+      "updated": "2026-12-19T17:05:40.375496+00:00"
     },
     "annso": {
-      "updated": "2026-12-19T12:09:04.258848+00:00"
+      "updated": "2026-12-19T17:05:40.512405+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-watch-1639332748",
+      "author": "annso",
+      "name": "Ann-Sophie",
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "url": "https://letterboxd.com/annso/film/dune-part-three/",
+      "date": "2026-12-17",
+      "published": "2026-12-20T03:46:13+13:00",
+      "rating": 4.0,
+      "review": "",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "tmdbId": "1170608",
+      "backdrop": "",
+      "imageSource": ""
+    },
     {
       "id": "letterboxd-review-1633533858",
       "author": "hejrafa",
