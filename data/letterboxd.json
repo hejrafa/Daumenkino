@@ -1,14 +1,37 @@
 {
-  "updated": "2026-12-23T13:50:05.773147+00:00",
+  "updated": "2026-12-23T22:56:52.870946+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-23T13:50:05.640142+00:00"
+      "updated": "2026-12-23T22:56:52.471783+00:00"
     },
     "annso": {
-      "updated": "2026-12-23T13:50:05.768051+00:00"
+      "updated": "2026-12-23T22:56:52.624863+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-review-1648994988",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "year": "2026",
+      "url": "https://letterboxd.com/hejrafa/film/the-further-mis-adventures-of-cliff-booth/1/",
+      "date": "2026-12-23",
+      "published": "2026-12-24T08:09:22+13:00",
+      "rating": 5,
+      "review": "Son, I think she likes you.",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/4/3/3/9/1334339-the-further-mis-adventures-of-cliff-booth-0-600-0-900-crop.jpg?v=60142816e0",
+      "tmdbId": "1457866",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
+        "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+        "https://image.tmdb.org/t/p/w1280/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+        "https://image.tmdb.org/t/p/w1280/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg"
+      ]
+    },
     {
       "id": "letterboxd-review-1644921377",
       "author": "hejrafa",
