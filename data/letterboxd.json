@@ -1,14 +1,37 @@
 {
-  "updated": "2026-12-24T13:53:54.111878+00:00",
+  "updated": "2026-12-24T22:55:42.997789+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-24T13:53:53.988461+00:00"
+      "updated": "2026-12-24T22:55:42.726055+00:00"
     },
     "annso": {
-      "updated": "2026-12-24T13:53:54.107194+00:00"
+      "updated": "2026-12-24T22:55:42.807249+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-review-1651613744",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "The Holdovers",
+      "year": "2023",
+      "url": "https://letterboxd.com/hejrafa/film/the-holdovers/3/",
+      "date": "2026-12-24",
+      "published": "2026-12-25T09:34:33+13:00",
+      "rating": 5,
+      "review": "This took my usual ‘Home Alone’ spot for christmas.",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/5/5/5/6/4/755564-the-holdovers-0-600-0-900-crop.jpg?v=99bbdd8955",
+      "tmdbId": "840430",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/A99WMiz0ASpH9coOFrxSEuwTWx0.jpg",
+        "https://image.tmdb.org/t/p/w1280/3zOLylq9VC1VMbPS8r5s3irQUlc.jpg",
+        "https://image.tmdb.org/t/p/w1280/fdfJVwWnMVTb3pWcODEKIlROWLP.jpg",
+        "https://image.tmdb.org/t/p/w1280/sQLMaESdeELB7Dl8HdxfGlZYRzu.jpg"
+      ]
+    },
     {
       "id": "letterboxd-review-1648994988",
       "author": "hejrafa",
