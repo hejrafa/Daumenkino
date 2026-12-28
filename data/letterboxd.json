@@ -1,14 +1,54 @@
 {
-  "updated": "2026-12-28T06:35:33.748088+00:00",
+  "updated": "2026-12-28T22:28:45.199092+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-28T06:35:33.642150+00:00"
+      "updated": "2026-12-28T22:28:44.930888+00:00"
     },
     "annso": {
-      "updated": "2026-12-28T06:35:33.743915+00:00"
+      "updated": "2026-12-28T22:28:45.068837+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-review-1662360295",
+      "author": "hejrafa",
+      "name": "Rafael",
+      "title": "Jimpa",
+      "year": "2025",
+      "url": "https://letterboxd.com/hejrafa/film/jimpa/",
+      "date": "2026-12-28",
+      "published": "2026-12-29T11:09:04+13:00",
+      "rating": 3.0,
+      "review": "Thanks for sharing your research for your Dumbledore character Johnpa.",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/6/9/7/6/7/1169767-jimpa-0-600-0-900-crop.jpg?v=bc4932d342",
+      "tmdbId": "1286491",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lKSxL53zjKG1xpXcGEhIyczx1k9.jpg",
+      "imageSource": "TMDB",
+      "backdrops": [
+        "https://image.tmdb.org/t/p/w1280/yndZAEwxWVO7I588NrxESj66EXU.jpg",
+        "https://image.tmdb.org/t/p/w1280/xhBVQHMfiueA0Sadk5CwlRkaFbF.jpg",
+        "https://image.tmdb.org/t/p/w1280/y4iCvT1cIiiPsV9sMj94QjWOFQT.jpg",
+        "https://image.tmdb.org/t/p/w1280/cepirq9eteIxBOh9zQcfzMo4aQN.jpg"
+      ]
+    },
+    {
+      "id": "letterboxd-watch-1661193964",
+      "author": "annso",
+      "name": "Ann-Sophie",
+      "title": "The Beach",
+      "year": "2000",
+      "url": "https://letterboxd.com/annso/film/the-beach/",
+      "date": "2026-12-27",
+      "published": "2026-12-29T01:10:42+13:00",
+      "rating": 3.0,
+      "review": "",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/6z/mc/fc/co/2FBMTpxVgsAQOFQRMDUkGRsfREC-0-600-0-900-crop.jpg?v=f05b133c0d",
+      "tmdbId": "1907",
+      "backdrop": "",
+      "imageSource": ""
+    },
     {
       "id": "letterboxd-watch-1659474729",
       "author": "annso",
