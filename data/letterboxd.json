@@ -1,14 +1,31 @@
 {
-  "updated": "2026-12-28T22:28:45.199092+00:00",
+  "updated": "2026-12-29T07:08:29.722668+00:00",
   "feeds": {
     "hejrafa": {
-      "updated": "2026-12-28T22:28:44.930888+00:00"
+      "updated": "2026-12-29T07:08:29.578225+00:00"
     },
     "annso": {
-      "updated": "2026-12-28T22:28:45.068837+00:00"
+      "updated": "2026-12-29T07:08:29.718695+00:00"
     }
   },
   "entries": [
+    {
+      "id": "letterboxd-watch-1662586420",
+      "author": "annso",
+      "name": "Ann-Sophie",
+      "title": "Jimpa",
+      "year": "2025",
+      "url": "https://letterboxd.com/annso/film/jimpa/",
+      "date": "2026-12-28",
+      "published": "2026-12-29T12:25:49+13:00",
+      "rating": 3.0,
+      "review": "",
+      "spoiler": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/6/9/7/6/7/1169767-jimpa-0-600-0-900-crop.jpg?v=bc4932d342",
+      "tmdbId": "1286491",
+      "backdrop": "",
+      "imageSource": ""
+    },
     {
       "id": "letterboxd-review-1662360295",
       "author": "hejrafa",
